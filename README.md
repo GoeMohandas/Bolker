@@ -8,7 +8,7 @@ You can learn more about Kirby at [getkirby.com](https://getkirby.com).
 
 <img src="http://getkirby.com/assets/images/github/STDF_Reader-screen.png" />
 
-# upgraded
+# Discord3dsMax
 
 You can try Kirby and the STDF_Reader on your local machine or on a test server as long as you need to make sure it is the right tool for your next project. … and when you’re convinced, [buy your license](https://getkirby.com/buy).
 
